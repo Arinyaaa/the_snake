@@ -1,5 +1,5 @@
-from random import randint
-import pygame
+from random import randint #импорт библиотеки рандит (генерирует случайное целое число в заданном диапазоне (включая обе границы диапазона))
+import pygame #набор модулей Python, специально разработанных для создания видеоигр и мультимедийных приложений.
 
 # Размер окна
 SCREEN_WIDTH, SCREEN_HEIGHT = 640, 480
